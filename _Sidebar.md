@@ -25,8 +25,6 @@
 <ol>
 <li><a href="#">Recording</a>
 <li><a href="#">Slides</a>
-<li><a href="#">Questions</a>
-
 </ol>
 </details>
 
@@ -40,13 +38,12 @@
 </details>
 
 <details>
-<summary><b>Hemworks</b></summary>
+<summary><b>Homeworks</b></summary>
 <ol>
 <li><a href="#">Quizz</a>
 <li><a href="#">Hands-on</a>
 <li><a href="#">Katacoda</a>
 <li><a href="#">Lesson DS101</a>
-
 </ol>
 </details>
 
