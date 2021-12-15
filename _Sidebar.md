@@ -18,7 +18,7 @@
 </ol>
 </details>
 
-[**II - Week1**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
+[**II - Introduction to Cassandra**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
 
 <details>
 <summary><b>Live workshops</b></summary>
@@ -50,7 +50,7 @@
 </ol>
 </details>
 
-[**III - Week2**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
+[**III - Data Modelling**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
 
 <details>
 <summary><b>Live workshops</b></summary>
@@ -82,7 +82,7 @@
 </ol>
 </details>
 
-[**IV - Week3**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
+[**IV - Application Development**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
 
 <details>
 <summary><b>Live workshops</b></summary>
@@ -104,7 +104,7 @@
 </details>
 
 <details>
-<summary><b>Hemworks</b></summary>
+<summary><b>Homeworks</b></summary>
 <ol>
 <li><a href="#">Quizz</a>
 <li><a href="#">Hands-on</a>
@@ -114,7 +114,7 @@
 </ol>
 </details>
 
-[**V - Week4**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
+[**V - Api and Microservices**](https://github.com/datastaxdevs/bootcamp-fullstack-apps-with-cassandra/wiki)
 
 <details>
 <summary><b>Live workshops</b></summary>
